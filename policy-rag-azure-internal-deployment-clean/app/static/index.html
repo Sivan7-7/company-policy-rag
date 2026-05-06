@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>公司政策 AI 助手</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="workspace" aria-label="公司政策 AI 助手">
+        <header class="topbar">
+          <div>
+            <h1>公司政策 AI 助手</h1>
+            <p id="status">正在读取索引状态...</p>
+          </div>
+          <div class="actions">
+            <label class="upload-button">
+              上传政策
+              <input id="fileInput" type="file" accept=".pdf,.docx,.txt,.md,.csv" />
+            </label>
+            <button id="syncBtn" type="button">同步索引</button>
+          </div>
+        </header>
+
+        <section id="chat" class="chat" aria-live="polite"></section>
+
+        <form id="askForm" class="composer">
+          <textarea id="question" rows="2" placeholder="请输入政策问题，例如：试用期员工是否享有年假？"></textarea>
+          <button id="askBtn" type="submit">提问</button>
+        </form>
+      </section>
+    </main>
+    <script src="/static/app.js"></script>
+  </body>
+</html>
+
